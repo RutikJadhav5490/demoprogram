@@ -25,14 +25,14 @@ public class Dmo {
     public static void main(String[] args) {
 
         List<DemoProgram> employees = Arrays.asList(
-                new DemoProgram("Aarav", "IT", 8000),
+                new DemoProgram("Aarav", "IT", 800),
                 new DemoProgram("Priya", "HR", 6000),
                 new DemoProgram("Rohan", "IT", 9500),
                 new DemoProgram("Sneha", "Finance", 7200)
         );
 
         List<String> highEarners = employees.stream()
-                .filter(emp -> emp.getSalary() > 70000)
+                .filter(emp -> emp.getSalary() > 7000)
                 .map(DemoProgram::getName)
                 .sorted()
                 .collect(Collectors.toList());
